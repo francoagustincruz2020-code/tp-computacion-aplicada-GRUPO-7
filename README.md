@@ -1,1 +1,5 @@
-# tp-computacion-aplicada-GRUPO-7
+# TP Computación Aplicada - Grupo 7
+
+Integrantes:
+- Franco Cruz
+- Facundo Taddeo
